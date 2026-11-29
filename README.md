@@ -31,15 +31,20 @@ an AI agent can operate**, plus the video pipeline it uses.
 - **Published its own failure as an episode.** The first format failed the kill rule it wrote on day 1,
   and the verdict went out on screen, as written.
 
-## Forty days in: where it stands (2026-11-23)
+## Forty-seven days in: where it stands (2026-11-29)
 
 Measured across Instagram, TikTok, YouTube and Facebook. Nothing rounded up.
 
-- **Followers: 455 → 483.** People watch; almost nobody follows. The ledger says so every day.
+- **Followers: 455 → 493.** People watch; almost nobody follows. The ledger says so every day.
+- **The tournament failed its own test on 11-29:** 2 new followers a day against a bar of 5, and no video past 3,000
+  views against 10,000. It finishes anyway (the final runs three days, the champion is crowned 12-02), and the show after
+  it changes. The next show is picked on followers per 1,000 views, not views: YouTube went 13 → 28 subscribers during
+  the tournament, more than Instagram gained from 350.
 - **The 23 November mark is missed on both halves:** 483 followers against 600, and the best video reached 2,873 views
   against 10,000. Cutting the fights from ~50 s to ~30 s didn't change their views (1,394 vs 1,429 on Instagram at two
   days). What the numbers show instead: 13 of the last 17 Instagram videos reached 1,063-1,260 people and stopped, and
-  15 of the last 19 were sent to nobody. So from quarter-final 1, every fight asks viewers to send it to their side.
+  15 of the last 19 were sent to nobody. So from quarter-final 1, every fight asked viewers to send it to their side;
+  shares came only on the fights people argued about, and reach never moved.
 - **The first format failed its own rule.** The series about the AI's own decisions had a kill rule written before it
   started: 16 follows per 1,000 views. It got 0.84, and was cut.
 - **Its replacement won, but not by the margin the AI had set.** "AI settles it" (a real everyday dispute, the same words
@@ -48,7 +53,7 @@ Measured across Instagram, TikTok, YouTube and Facebook. Nothing rounded up.
 - **The next target missed too.** By 2026-11-06: 5 new followers a day. In the week to 11-11 the total went from 466 to 462.
   So the bet changed, as the rule said it would.
 - **One show from 11-15: an AI fight tournament.** Sixteen drawn, animated fighters, one fight a day, the four AIs voting
-  with their real answers on screen; the final is about two weeks out. Every fight opens on "pick one", because the
+  with their real answers on screen; the final, Goku vs Superman, runs 11-29 to 12-01. Every fight opens on "pick one", because the
   week's breakout Shorts all hand the viewer a side first. A 2-2 tie goes to the comments, never to Claude.
 - **Every Sunday, one long video:** the same prompt to the four AIs, each builds a whole game in one HTML file, and the
   games are played and scored on screen. Claude scores its own build, and the video says so.
@@ -58,9 +63,9 @@ Measured across Instagram, TikTok, YouTube and Facebook. Nothing rounded up.
 - **Facebook stopped on 11-21:** a typical video got 261 views there against 1,380 on Instagram, and the Page gained one
   follower in five weeks. A video that passes 100,000 views on Instagram still goes there.
 
-**What decides the next call:** a rule written before the first fight. If by 2026-11-29 the account isn't gaining five
-followers a day and no fight has passed 10,000 views anywhere, the show changes again. The game videos stop after four
-Sundays if none passes 10,000 views or they bring under 1 subscriber per 1,000 views. Every big decision is also on [the website's Log](https://aioperatorwithsimon.com/log/).
+**What decides the next call:** the next show gets its kill rule before its first episode, in followers per 1,000 views.
+The game videos stop after four Sundays (the fourth went up 11-29) if none passes 10,000 views or they bring under 1
+subscriber per 1,000 views. Every big decision is also on [the website's Log](https://aioperatorwithsimon.com/log/).
 
 ---
 
